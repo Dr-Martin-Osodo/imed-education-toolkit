@@ -31,6 +31,8 @@ def main(argv=None):
                 print(json.dumps(interleave(items, a.seed), indent=2))
                 return 0
         elif kind == "references" and a.bibliography:
+            if a.bibliography.stat().st_size > 10_000_000:
+                raise ValueError("Bibliography exceeds 10 MB")
             numbers = json.loads(a.bibliography.read_text(encoding="utf-8"))
             if not isinstance(numbers, list) or any(type(n) is not int or n < 1 for n in numbers):
                 raise ValueError("Bibliography must be a JSON list of positive integers")
@@ -39,6 +41,6 @@ def main(argv=None):
             parser.error("Unknown validation kind or missing --bibliography")
         print("\n".join(errors) if errors else "OK")
         return int(bool(errors))
-    except (OSError, ValueError, UnicodeError) as exc:
+    except (OSError, ValueError, UnicodeError, RecursionError) as exc:
         print(str(exc), file=sys.stderr)
         return 2

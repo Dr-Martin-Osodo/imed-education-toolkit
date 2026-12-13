@@ -28,3 +28,7 @@ CI run [49111813512](https://github.com/Dr-Martin-Osodo/imed-education-toolkit/a
 - Verify CI on any subsequent candidate commit before freezing.
 
 No merge, tag, publication or private repository changes. P1/P2 remain future work.
+
+## Targeted security retry
+
+Run 49111989855 passed all ten jobs. Main branch protection confirmed disabled; repository rulesets empty. Detailed protection endpoint denied; private reporting endpoint unavailable. Node24 action v6 SHAs verified against upstream action.yml and pinned; regression pending. Bibliography size limit and deeply nested JSON error handling corrected. Comprehensive security audit remains incomplete; no freeze.
