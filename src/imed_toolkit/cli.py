@@ -18,7 +18,10 @@ def main(argv=None):
             kind, path = a.command, a.args[0]
         else:
             parser.error("Invalid arguments")
-        source = Path(path).read_text(encoding="utf-8")
+        file = Path(path)
+        if file.stat().st_size > 10_000_000:
+            raise ValueError("Input exceeds 10 MB")
+        source = file.read_text(encoding="utf-8")
         if kind == "svg":
             errors = validate_svg(source)
         elif kind in ("questions", "shuffle"):

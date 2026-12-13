@@ -5,8 +5,8 @@ def validate_svg(source):
     """Conservative static SVG subset; not a general-purpose sanitizer."""
     if not isinstance(source, str) or len(source) > 250_000:
         return ['Expected SVG text of at most 250000 characters']
-    if re.search(r'<!DOCTYPE|<!ENTITY', source, re.I):
-        return ["DTD/entity declarations prohibited"]
+    if re.search(r'<!DOCTYPE|<!ENTITY|<\?(?!xml\s)', source, re.I):
+        return ["DTD/entity declarations and processing instructions prohibited"]
     try:
         root = ET.fromstring(source)
     except ET.ParseError as exc:

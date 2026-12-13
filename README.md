@@ -29,3 +29,5 @@ Validators return lists of findings; an empty list indicates no detected structu
 Synthetic examples only. No licensed clinical banks or patient records. Structural validation cannot establish clinical accuracy, pedagogical difficulty, reference authenticity or SVG rendering safety. Never render untrusted SVG based solely on this lint.
 
 MIT licensed. See CONTRIBUTING.md and SECURITY.md. Development status: unreleased foundation candidate.
+
+Legacy checkout command: `python toolkit.py questions examples/questions.json` (no installation required). The bundled JSON Schema checks shape; runtime validation also checks answer bounds, normalized duplicates and rationale alignment.
