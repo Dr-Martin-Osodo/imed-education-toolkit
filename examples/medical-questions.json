@@ -1,0 +1,57 @@
+[
+  {
+    "id": "synthetic-0",
+    "tier": 0,
+    "stem": "Which organ pumps blood?",
+    "options": [
+      "Heart",
+      "Liver",
+      "Kidney"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "synthetic-1",
+    "tier": 1,
+    "stem": "Which measurement describes heart beats per minute?",
+    "options": [
+      "Heart rate",
+      "Temperature",
+      "Mass"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "synthetic-2",
+    "tier": 2,
+    "stem": "A fictional patient has a pulse of 80/min. Which unit describes this rate?",
+    "options": [
+      "Beats per minute",
+      "Millimetres",
+      "Litres"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "synthetic-3",
+    "tier": 3,
+    "stem": "A synthetic dataset contains repeated patient-free observations. Which approach avoids counting the same observation twice?",
+    "options": [
+      "Deduplicate by stable ID",
+      "Duplicate every row",
+      "Discard all IDs"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "synthetic-4",
+    "tier": 4,
+    "stem": "An educator compares two synthetic assessments with different difficulty distributions. Which design best reduces confounding by difficulty?",
+    "options": [
+      "Match difficulty distributions",
+      "Ignore difficulty",
+      "Compare raw totals only"
+    ],
+    "answer": 0
+  }
+]

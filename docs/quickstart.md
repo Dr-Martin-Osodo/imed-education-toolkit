@@ -1,0 +1,1 @@
+See README for installation. Use `imed validate references notes.md --bibliography numbers.json` where numbers.json contains positive integer reference IDs. Exit codes: 0 success, 1 findings, 2 input/usage error. Use `imed shuffle FILE --seed 42` for reproducible ordering.
